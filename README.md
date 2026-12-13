@@ -25,6 +25,9 @@ The project uses FreeRTOS to manage concurrent tasks and Modbus for communicatio
 - Modbus communication with external components.
 - Hardware and software integration using the Raspberry Pi Pico SDK.
 
+## User manual
+Check [User Manual](https://github.com/veeveevu/Greenhouse-CO2-Controller/blob/main/UserManual.pdf)
+
 ## Implementation
 
 The software is structured around multiple FreeRTOS tasks, allowing different parts of the system to operate concurrently.
@@ -32,6 +35,8 @@ The software is structured around multiple FreeRTOS tasks, allowing different pa
 FreeRTOS mechanisms are used to coordinate task execution and handle communication between tasks. Modbus is implemented for communication with external devices.
 
 The project provided practical experience in developing concurrent embedded applications, working with communication protocols and integrating software with hardware.
+
+Project's software implementation are discussed in [Project Documentation](https://github.com/veeveevu/Greenhouse-CO2-Controller/blob/main/ProjectDocumentation.pdf)
 
 ## What We Learned
 
