@@ -49,7 +49,7 @@ Project's software implementation are discussed in [Project Documentation](https
 This project was developed collaboratively by:
 
 - **[Vivian](https://github.com/veeveevu)** – Reading sensor data via Modbus and controlling actuators based on sensor readings.
-- **[Anh Huynh](https://github.com/anh-tq-huynh)** – Reading data from the differential pressure sensor, developing the system UI and implementing the serial console for system configuration and control.
+- **[Anh](https://github.com/anh-tq-huynh)** – Reading data from the differential pressure sensor, developing the system UI and implementing the serial console for system configuration and control.
 
 Both contributors collaborated on the system design, implementation and testing.
 
