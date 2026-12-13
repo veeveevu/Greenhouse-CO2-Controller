@@ -43,4 +43,4 @@ The project provided practical experience in developing concurrent embedded appl
 
 ## Project Status
 
-Developed as part of my IoT & Embedded Systems studies at Metropolia University of Applied Sciences.
+Developed as part of our IoT & Embedded Systems studies at Metropolia University of Applied Sciences.
