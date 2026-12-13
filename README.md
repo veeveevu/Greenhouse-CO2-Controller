@@ -12,7 +12,7 @@ The project uses FreeRTOS to manage concurrent tasks and Modbus for communicatio
 - **Microcontroller:** Raspberry Pi Pico
 - **Development framework:** Pico SDK
 - **Real-time operating system:** FreeRTOS
-- **Communication protocol:** Modbus
+- **Communication protocol:** Modbus, UART, I2C
 
 ## Key Features
 
