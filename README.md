@@ -6,6 +6,16 @@ The Greenhouse CO2 Controller is an embedded systems project developed using C++
 
 The project uses FreeRTOS to manage concurrent tasks and Modbus for communication between system components.
 
+The project was eventually tested on the test system, which includes the fan and actual sensors, while it was developed in the small-scaled system with simulated sensors. 
+
+Test system
+
+<img width="517" height="589" alt="image" src="https://github.com/user-attachments/assets/0e50ccf6-4e48-4366-a6c7-d4f9ed30daaf" />
+
+Small-scaled simulated system
+<img width="848" height="521" alt="image" src="https://github.com/user-attachments/assets/371f5bc0-cd28-4c9c-926d-01c210e39bbc" />
+
+
 ## Technologies
 
 - **Programming language:** C++
