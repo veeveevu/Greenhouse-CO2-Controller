@@ -33,7 +33,7 @@ FreeRTOS mechanisms are used to coordinate task execution and handle communicati
 
 The project provided practical experience in developing concurrent embedded applications, working with communication protocols and integrating software with hardware.
 
-## What I Learned
+## What We Learned
 
 - Developing embedded applications in C++.
 - Working with FreeRTOS and real-time task management.
