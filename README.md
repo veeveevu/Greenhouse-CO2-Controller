@@ -17,6 +17,9 @@ The project uses FreeRTOS to manage concurrent tasks and Modbus for communicatio
 ## Key Features
 
 - CO2 monitoring and control functionality.
+- Differential pressure sensor controlled with I2C.
+- Visualisation via OLED with I2C.
+- Control CO2 setpoint and enter WIFI credentials with serial console enabled by UART.
 - Task management and synchronisation using FreeRTOS.
 - Communication between tasks using RTOS synchronisation mechanisms.
 - Modbus communication with external components.
