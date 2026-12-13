@@ -24,7 +24,7 @@ The project uses FreeRTOS to manage concurrent tasks and Modbus for communicatio
 - Communication with external components using Modbus.
 
 ## User manual
-Check [User Manual](https://github.com/veeveevu/Greenhouse-CO2-Controller/blob/main/UserManual.pdf)
+View the [User Manual](https://github.com/veeveevu/Greenhouse-CO2-Controller/blob/main/UserManual.pdf) for instructions on how to use the system
 
 ## Implementation
 
