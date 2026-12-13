@@ -44,6 +44,15 @@ Project's software implementation are discussed in [Project Documentation](https
 - Using Modbus in an embedded system.
 - Integrating software and hardware with the Raspberry Pi Pico SDK.
 
+## Contributors
+
+This project was developed collaboratively by:
+
+- **[Vivian](https://github.com/veeveevu)** – Reading sensor data via Modbus and controlling actuators based on sensor readings.
+- **[Anh Huynh](https://github.com/anh-tq-huynh)** – Reading data from the differential pressure sensor, developing the system UI and implementing the serial console for system configuration and control.
+
+Both contributors collaborated on the system design, implementation and testing.
+
 ## Project Status
 
 Developed as part of our IoT & Embedded Systems studies at Metropolia University of Applied Sciences.
