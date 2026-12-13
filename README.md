@@ -17,13 +17,11 @@ The project uses FreeRTOS to manage concurrent tasks and Modbus for communicatio
 ## Key Features
 
 - CO2 monitoring and control functionality.
-- Differential pressure sensor controlled with I2C.
-- Visualisation via OLED with I2C.
-- Control CO2 setpoint and enter WIFI credentials with serial console enabled by UART.
+- Differential pressure sensor interfaced via I2C.
+- OLED display for system information and sensor readings, using I2C.
+- Serial console for adjusting the CO2 setpoint and configuring Wi-Fi credentials via UART.
 - Task management and synchronisation using FreeRTOS.
-- Communication between tasks using RTOS synchronisation mechanisms.
-- Modbus communication with external components.
-- Hardware and software integration using the Raspberry Pi Pico SDK.
+- Communication with external components using Modbus.
 
 ## User manual
 Check [User Manual](https://github.com/veeveevu/Greenhouse-CO2-Controller/blob/main/UserManual.pdf)
@@ -38,7 +36,7 @@ The project provided practical experience in developing concurrent embedded appl
 
 Project's software implementation are discussed in [Project Documentation](https://github.com/veeveevu/Greenhouse-CO2-Controller/blob/main/ProjectDocumentation.pdf)
 
-## What We Learned
+## What We Implemented
 
 - Developing embedded applications in C++.
 - Working with FreeRTOS and real-time task management.
