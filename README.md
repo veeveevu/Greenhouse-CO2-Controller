@@ -1,9 +1,43 @@
-# rp2040-freertos-CPP-template
+# Greenhouse CO2 Controller
 
-This is a template project for developing FreeRTOS based applications on Raspberry Pi RP2040 based boards. 
-This template uses the "official" RP2040 port from the Raspberry Pi Foundation.
-A stripped down version of FreeRTOSKernel V10.6.2 is included in the project. 
-All other ports except RP2040 port have been removed to reduce disk usage.
+## Overview
 
-The drivers included in the project are interrupt driven and require FreeRTOS to work correctly.
+The Greenhouse CO2 Controller is an embedded systems project developed using C++ and the Raspberry Pi Pico SDK. The system is designed to monitor and control CO2 levels in a greenhouse environment.
 
+The project uses FreeRTOS to manage concurrent tasks and Modbus for communication between system components.
+
+## Technologies
+
+- **Programming language:** C++
+- **Microcontroller:** Raspberry Pi Pico
+- **Development framework:** Pico SDK
+- **Real-time operating system:** FreeRTOS
+- **Communication protocol:** Modbus
+
+## Key Features
+
+- CO2 monitoring and control functionality.
+- Task management and synchronisation using FreeRTOS.
+- Communication between tasks using RTOS synchronisation mechanisms.
+- Modbus communication with external components.
+- Hardware and software integration using the Raspberry Pi Pico SDK.
+
+## Implementation
+
+The software is structured around multiple FreeRTOS tasks, allowing different parts of the system to operate concurrently.
+
+FreeRTOS mechanisms are used to coordinate task execution and handle communication between tasks. Modbus is implemented for communication with external devices.
+
+The project provided practical experience in developing concurrent embedded applications, working with communication protocols and integrating software with hardware.
+
+## What I Learned
+
+- Developing embedded applications in C++.
+- Working with FreeRTOS and real-time task management.
+- Implementing task synchronisation and inter-task communication.
+- Using Modbus in an embedded system.
+- Integrating software and hardware with the Raspberry Pi Pico SDK.
+
+## Project Status
+
+Developed as part of my IoT & Embedded Systems studies at Metropolia University of Applied Sciences.
